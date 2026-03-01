@@ -1,0 +1,80 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+/* Kanban Styles from Repairs Index */
+.kanban-board {
+    display: flex;
+    overflow-x: hidden;
+    gap: 1rem;
+    padding-bottom: 1rem;
+    align-items: flex-start;
+    width: 100%;
+}
+.kanban-column {
+    min-width: 0;
+    flex: 1;
+    background: #1e2235;
+    border-radius: 12px;
+    padding: 1rem;
+    border: 1px solid #2d334a;
+    display: flex;
+    flex-direction: column;
+    max-height: 80vh;
+}
+.kanban-column[data-status="diagnostic"] { border-top: 4px solid #6c757d; }
+.kanban-column[data-status="in_progress"] { border-top: 4px solid #0d6efd; }
+.kanban-column[data-status="testing"] { border-top: 4px solid #0dcaf0; }
+.kanban-column[data-status="ready"] { border-top: 4px solid #198754; }
+
+.kanban-header h6 {
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+}
+
+.kanban-card {
+    background: #252a40;
+    border-radius: 8px;
+    padding: 1rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    border: 1px solid #2d334a;
+    margin-bottom: 1rem;
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: grab;
+}
+.kanban-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+    border-color: #3b425b;
+}
+
+.sortable-ghost {
+    opacity: 0.4;
+    background-color: #2d334a;
+    border: 2px dashed #4b5563;
+}
+.sortable-drag {
+    cursor: grabbing;
+    opacity: 0.9;
+    transform: scale(1.02);
+}
+
+.badge-modern {
+    padding: 0.35em 0.65em;
+    font-size: 0.7rem;
+    font-weight: 600;
+    border-radius: 6px;
+}
+.badge-modern.urgent { background-color: rgba(220, 53, 69, 0.2); color: #ea868f; }
+.badge-modern.normal { background-color: rgba(255, 193, 7, 0.2); color: #ffda6a; }
+.badge-modern.diagnostic { background-color: rgba(13, 202, 240, 0.2); color: #6edff6; }

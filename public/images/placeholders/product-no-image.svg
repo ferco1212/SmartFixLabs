@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" role="img" aria-label="Producto sin imagen">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#1f2937"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <g fill="none" stroke="#22d3ee" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" opacity="0.9">
+    <rect x="180" y="120" width="280" height="220" rx="18"/>
+    <path d="M215 296l70-70 54 54 44-44 42 42"/>
+    <circle cx="276" cy="186" r="20"/>
+  </g>
+  <text x="320" y="390" text-anchor="middle" fill="#9ca3af" font-family="Arial, Helvetica, sans-serif" font-size="24">Imagen no disponible</text>
+</svg>

@@ -1,0 +1,68 @@
+{
+  "resources/css/app.css": {
+    "file": "assets/app-bTV-8kqM.css",
+    "src": "resources/css/app.css",
+    "isEntry": true,
+    "name": "app",
+    "names": [
+      "app.css"
+    ]
+  },
+  "resources/css/styles.css": {
+    "file": "assets/styles-DQsFRX1H.css",
+    "src": "resources/css/styles.css",
+    "isEntry": true,
+    "name": "styles",
+    "names": [
+      "styles.css"
+    ]
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-CKl8NZMC.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true
+  },
+  "resources/js/ecommerce-index.js": {
+    "file": "assets/ecommerce-index-W2QI2yRP.js",
+    "name": "ecommerce-index",
+    "src": "resources/js/ecommerce-index.js",
+    "isEntry": true
+  },
+  "resources/js/layout-shell.js": {
+    "file": "assets/layout-shell-D68S14zI.js",
+    "name": "layout-shell",
+    "src": "resources/js/layout-shell.js",
+    "isEntry": true
+  },
+  "resources/js/main.js": {
+    "file": "assets/main-B8KesLwW.js",
+    "name": "main",
+    "src": "resources/js/main.js",
+    "isEntry": true
+  },
+  "resources/js/new-ticket-modal.js": {
+    "file": "assets/new-ticket-modal-DlnBU43-.js",
+    "name": "new-ticket-modal",
+    "src": "resources/js/new-ticket-modal.js",
+    "isEntry": true
+  },
+  "resources/js/public-navbar.js": {
+    "file": "assets/public-navbar-CAieZm0c.js",
+    "name": "public-navbar",
+    "src": "resources/js/public-navbar.js",
+    "isEntry": true
+  },
+  "resources/js/rbac-sidebar.js": {
+    "file": "assets/rbac-sidebar-rs8HZcmB.js",
+    "name": "rbac-sidebar",
+    "src": "resources/js/rbac-sidebar.js",
+    "isEntry": true
+  },
+  "resources/js/repairs-index.js": {
+    "file": "assets/repairs-index-8QVgUHIG.js",
+    "name": "repairs-index",
+    "src": "resources/js/repairs-index.js",
+    "isEntry": true
+  }
+}
